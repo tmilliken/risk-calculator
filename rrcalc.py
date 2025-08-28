@@ -11,7 +11,7 @@ class FuturesCalculator:
         self.account_balance = 0
         self.tick_size = 0.25
         self.tick_value = 1.25
-        self.data_file = "futures_calculator_data.json"
+        self.data_file = "risk_calculator_data.json"
     
     def save_data(self):
         """Save current parameters to file"""
